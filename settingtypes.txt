@@ -1,0 +1,2 @@
+animated_screwdriver_animation_time (Rotation animation time) float 0.4 0.2 2.0
+animated_screwdriver_register_tool (Whether or not to register a screwdriver tool if none exists) bool true
